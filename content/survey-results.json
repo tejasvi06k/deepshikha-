@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "title": "Community survey: helping families find support",
+    "instrument": "Anonymous Google Form, 16 questions, voluntary, consent required",
+    "n": 13,
+    "collectedFrom": "[Add: first response date]",
+    "collectedTo": "[Add: last response date]",
+    "status": "Pilot survey (convenience sample). Indicative, not representative."
+  },
+  "sample": {
+    "respondentType": [
+      {"label": "Volunteer / student", "count": 9},
+      {"label": "Other community member", "count": 3},
+      {"label": "Parent / guardian of a child with special needs", "count": 1},
+      {"label": "Parent / guardian of a child without special needs", "count": 0},
+      {"label": "Teacher / school staff", "count": 0},
+      {"label": "Health worker / anganwadi / ASHA", "count": 0}
+    ],
+    "location": [
+      {"label": "Ranchi city", "count": 9},
+      {"label": "Outside Jharkhand", "count": 4},
+      {"label": "Ranchi district (town or village)", "count": 0},
+      {"label": "Another district in Jharkhand", "count": 0}
+    ],
+    "language": [
+      {"label": "English", "count": 8},
+      {"label": "Both are fine", "count": 4},
+      {"label": "Hindi", "count": 1},
+      {"label": "Another language", "count": 0}
+    ]
+  },
+  "questions": {
+    "q4_heardOfDeepshikha": {"text": "Before today, had you heard of Deepshikha?", "multi": false, "options": [
+      {"label": "Yes, and I know what it does", "count": 7},
+      {"label": "No, this is the first time", "count": 5},
+      {"label": "Yes, but I am not sure what it does", "count": 1}]},
+    "q5_whereLookFirst": {"text": "Where would you look first if a child needed extra help?", "multi": true, "options": [
+      {"label": "Ask family or neighbours", "count": 6},
+      {"label": "An NGO or special school", "count": 6},
+      {"label": "School teacher", "count": 5},
+      {"label": "Doctor / hospital", "count": 4},
+      {"label": "Search on the internet", "count": 4},
+      {"label": "Anganwadi / ASHA / health worker", "count": 1},
+      {"label": "WhatsApp / Facebook / Instagram", "count": 1},
+      {"label": "I would not know where to go", "count": 1}]},
+    "q6_barriers": {"text": "What makes it hard to reach a special school or NGO?", "multi": true, "options": [
+      {"label": "Not knowing it exists", "count": 7},
+      {"label": "Distance and travel cost", "count": 6},
+      {"label": "Not knowing how to start or who to call", "count": 5},
+      {"label": "Fear of stigma / what people will say", "count": 5},
+      {"label": "Cost of services", "count": 4},
+      {"label": "No clear information online", "count": 4},
+      {"label": "Not sure the child needs help", "count": 3},
+      {"label": "Information not available in my language", "count": 2}]},
+    "q7_firstContact": {"text": "Preferred way to make first contact", "multi": false, "options": [
+      {"label": "Visit in person", "count": 6},
+      {"label": "Phone call", "count": 5},
+      {"label": "Online form on a website", "count": 1},
+      {"label": "Through a teacher / health worker", "count": 1},
+      {"label": "WhatsApp message", "count": 0}]},
+    "q8_earlySignsKnowledge": {"text": "How well do you know the early signs a child may need support? (1 = not at all, 5 = very well)", "multi": false, "scale": true, "options": [
+      {"label": "1", "count": 0}, {"label": "2", "count": 1}, {"label": "3", "count": 7}, {"label": "4", "count": 4}, {"label": "5", "count": 1}],
+      "mean": 3.38, "median": 3},
+    "q9_hardestSupport": {"text": "Kinds of support hardest to find nearby", "multi": true, "options": [
+      {"label": "Special education / special school", "count": 7},
+      {"label": "Speech therapy", "count": 5},
+      {"label": "Occupational or sensory therapy", "count": 4},
+      {"label": "Early screening and detection", "count": 4},
+      {"label": "Counselling and guidance for parents", "count": 4},
+      {"label": "Assistive devices", "count": 4},
+      {"label": "Skill training for older children and adults", "count": 3},
+      {"label": "Help with government schemes and certificates", "count": 3}]},
+    "q10_travel": {"text": "How far could a family realistically travel regularly?", "multi": false, "options": [
+      {"label": "Under 5 km", "count": 6},
+      {"label": "5 to 15 km", "count": 3},
+      {"label": "15 to 30 km", "count": 2},
+      {"label": "More than 30 km", "count": 1},
+      {"label": "Only if transport is provided", "count": 1}]},
+    "q11_infoWanted": {"text": "What people want to know before contacting an NGO", "multi": true, "options": [
+      {"label": "How admission works", "count": 7},
+      {"label": "Timings and location", "count": 6},
+      {"label": "Fees, and which services are free", "count": 5},
+      {"label": "Which conditions they support", "count": 5},
+      {"label": "Real stories from other families", "count": 5},
+      {"label": "Help with government schemes and certificates", "count": 4}]},
+    "q12_stigma": {"text": "How often do families of children with disabilities face stigma or misunderstanding?", "multi": false, "options": [
+      {"label": "Very often", "count": 7},
+      {"label": "Rarely", "count": 2},
+      {"label": "I am not sure", "count": 2},
+      {"label": "Sometimes", "count": 1},
+      {"label": "Never", "count": 1}]},
+    "q13_awarenessChannels": {"text": "Awareness channels that would work best locally", "multi": true, "options": [
+      {"label": "WhatsApp groups", "count": 6},
+      {"label": "Social media", "count": 6},
+      {"label": "Local radio or TV", "count": 4},
+      {"label": "Community events and camps", "count": 4},
+      {"label": "Posters in clinics and health centres", "count": 2},
+      {"label": "Talks at schools and anganwadis", "count": 1},
+      {"label": "Through community or religious leaders", "count": 0}]},
+    "q14_wouldShare": {"text": "Would you share information about Deepshikha with a family who may need support?", "multi": false, "options": [
+      {"label": "Yes", "count": 10}, {"label": "Maybe", "count": 2}, {"label": "No", "count": 1}]},
+    "q15_whatWouldMakeSupport": {"text": "What would make you more likely to support Deepshikha?", "multi": true, "options": [
+      {"label": "Volunteering my time", "count": 6},
+      {"label": "Hearing real stories of change", "count": 6},
+      {"label": "Seeing clearly how my donation is used", "count": 5},
+      {"label": "Spreading the word on WhatsApp / social media", "count": 5},
+      {"label": "Attending an awareness event", "count": 3}]},
+    "q16_openText": {"text": "One thing that would help families most (themes of 7 free-text answers)", "multi": false, "responses": 7, "themes": [
+      {"label": "Financial support / donations", "count": 2},
+      {"label": "Social support / trusted people sharing the daily load", "count": 2},
+      {"label": "Early detection by a trained person", "count": 1},
+      {"label": "Awareness", "count": 1},
+      {"label": "Nothing", "count": 1}]}
+  },
+  "headlines": [
+    {"id": "h1", "value": 7, "of": 13, "text": "named not knowing Deepshikha exists as a barrier: the most common barrier"},
+    {"id": "h2", "value": 11, "of": 13, "text": "prefer to make first contact by phone call or in-person visit; only 1 chose an online form"},
+    {"id": "h3", "value": 9, "of": 13, "text": "said a family could travel 15 km or less regularly"},
+    {"id": "h4", "value": 8, "of": 13, "text": "said families face stigma or misunderstanding very often or sometimes"},
+    {"id": "h5", "value": 10, "of": 13, "text": "would share information about Deepshikha with a family who may need support"}
+  ],
+  "limitations": [
+    "Pilot survey with 13 anonymous responses; a convenience sample, so results are indicative, not statistically representative.",
+    "9 of 13 respondents were volunteers or students and only 1 was a parent of a child with special needs; 4 of 13 live outside Jharkhand.",
+    "7 of 13 already knew Deepshikha, so awareness of the institute is likely overstated compared with the wider community.",
+    "Language preference (8 of 13 English) reflects this sample; Hindi and English support is kept because families in Ranchi may differ.",
+    "Multi-select questions add to more than 13 because people could choose several options.",
+    "One free-text answer repeated the question text and added little; it is counted only as an answer, not quoted."
+  ]
+}
